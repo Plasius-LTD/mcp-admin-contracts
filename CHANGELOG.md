@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+- Patch the compatible development process-launcher lock entry and retain installed argument-parser/child-process regressions (#95).
+
+- Align the tokenless publication client, final main check and isolated npm configuration with the Schema release contract (#95).
+
 - **Added**
   - (placeholder)
 
