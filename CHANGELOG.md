@@ -2,6 +2,20 @@
 
 ## Unreleased
 
+- **Added**
+  - (placeholder)
+
+- **Changed**
+  - (placeholder)
+
+- **Fixed**
+  - (placeholder)
+
+- **Security**
+  - (placeholder)
+
+## [0.7.2] - 2026-12-02
+
 - Patch the compatible development process-launcher lock entry and retain installed argument-parser/child-process regressions (#95).
 
 - Align the tokenless publication client, final main check and isolated npm configuration with the Schema release contract (#95).
@@ -434,3 +448,4 @@
 [0.6.7]: https://github.com/Plasius-LTD/mcp-admin-contracts/releases/tag/v0.6.7
 [0.7.0]: https://github.com/Plasius-LTD/mcp-admin-contracts/releases/tag/v0.7.0
 [0.7.1]: https://github.com/Plasius-LTD/mcp-admin-contracts/releases/tag/v0.7.1
+[0.7.2]: https://github.com/Plasius-LTD/mcp-admin-contracts/releases/tag/v0.7.2
