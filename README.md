@@ -366,3 +366,10 @@ controls restoration, while mandatory integrity checks cannot be bypassed.
 Rollback disables `cd.yml` without restoring administrative files or npm tokens.
 See [ADR 0008](docs/adrs/adr-0008-trusted-ci-and-confirmed-release-merges.md).
 <!-- END PLASIUS RELEASE INTEGRITY -->
+
+## Tokenless release guards
+
+Publication uses the owning repository main `cd.yml` and protected production
+environment with GitHub OIDC. The pinned client, final main check and isolated npm
+configuration are covered by executable release-boundary tests. See
+[the release design](docs/design/tokenless-release-guards.md) (Task #95).
