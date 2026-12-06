@@ -236,7 +236,7 @@ asset, or direct Blob reference. Hosts must return the same not-found response
 for absent, expired, and unavailable manifests to avoid adding a richer
 existence oracle.
 
-This package directly consumes the published `@plasius/schema ^1.5.1`
+This package directly consumes the published `@plasius/schema ^1.5.7`
 dependency. Packet and report descriptors bind their schema sources to its
 feedback contract version `1.0.0`, and their vocabularies and schema identity
 metadata are imported from that package at runtime. Entries are discriminated
@@ -298,7 +298,7 @@ rights. Disable processing to omit and reject writes while preserving reads,
 or disable the workflow flag to omit and reject all five tools.
 
 The registry references the independently versioned workflow schemas in
-`@plasius/schema` 1.5.0. Hosts must close the input and output objects, validate
+`@plasius/schema` 1.5.7. Hosts must close the input and output objects, validate
 the effective query and actor-free responses against those schemas, and
 bind opaque cursors to their packet or filters. Commands carry an expected
 revision and a random UUIDv4 key; the named tool supplies the action literal.
