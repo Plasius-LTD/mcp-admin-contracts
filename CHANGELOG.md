@@ -2,6 +2,20 @@
 
 ## Unreleased
 
+- **Added**
+  - (placeholder)
+
+- **Changed**
+  - (placeholder)
+
+- **Fixed**
+  - (placeholder)
+
+- **Security**
+  - (placeholder)
+
+## [0.7.3] - 2026-12-06
+
 - Refresh published Plasius dependency baselines and supported npm resolutions; qualify Schema 1.5.7 with the exact registry-integrity regression and current dependency documentation.
 
 - **Added**
@@ -451,3 +465,4 @@
 [0.7.0]: https://github.com/Plasius-LTD/mcp-admin-contracts/releases/tag/v0.7.0
 [0.7.1]: https://github.com/Plasius-LTD/mcp-admin-contracts/releases/tag/v0.7.1
 [0.7.2]: https://github.com/Plasius-LTD/mcp-admin-contracts/releases/tag/v0.7.2
+[0.7.3]: https://github.com/Plasius-LTD/mcp-admin-contracts/releases/tag/v0.7.3
