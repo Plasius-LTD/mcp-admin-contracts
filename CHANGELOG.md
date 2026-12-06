@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Refresh published Plasius dependency baselines and supported npm resolutions; qualify Schema 1.5.7 with the exact registry-integrity regression and current dependency documentation.
+
 - **Added**
   - (placeholder)
 
