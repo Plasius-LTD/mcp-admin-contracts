@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Refresh npm dependencies and qualify the published Schema 1.5.8 contract and registry integrity baseline.
+
 - **Added**
   - (placeholder)
 

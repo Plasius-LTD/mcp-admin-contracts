@@ -1072,7 +1072,7 @@ describe("MCP admin contracts", () => {
     ).toBe(false);
   });
 
-  it("consumes the published @plasius/schema ^1.5.7 contract directly", () => {
+  it("consumes the published @plasius/schema ^1.5.8 contract directly", () => {
     const packageManifest = JSON.parse(
       readFileSync(new URL("../package.json", import.meta.url), "utf8"),
     ) as {
@@ -1100,7 +1100,7 @@ describe("MCP admin contracts", () => {
       "utf8",
     );
 
-    expect(packageManifest.dependencies?.["@plasius/schema"]).toBe("^1.5.7");
+    expect(packageManifest.dependencies?.["@plasius/schema"]).toBe("^1.5.8");
     expect(packageManifest.devDependencies ?? {}).not.toHaveProperty(
       "@plasius/schema",
     );
@@ -1109,11 +1109,11 @@ describe("MCP admin contracts", () => {
     );
     expect(packageLock.packages?.["node_modules/@plasius/schema"]).toMatchObject(
       {
-        version: "1.5.7",
+        version: "1.5.8",
         resolved:
-          "https://registry.npmjs.org/@plasius/schema/-/schema-1.5.7.tgz",
+          "https://registry.npmjs.org/@plasius/schema/-/schema-1.5.8.tgz",
         integrity:
-          "sha512-irSNIgN+NDqMXe4aAg9OKA9d2HLxz8zj7LyFq3UZl3IswOB23CApzCX6ed+Wqjy5uvB9qOshnQJo56eHMbwVZA==",
+          "sha512-BvGea+vb5aLfCVDkNzdz6BgQPgFUB5WwnPg7V3VRacDEIi7XpzEU4qkahChfc9tIg1gJyNVfJO18AmIlxUHOmQ==",
       },
     );
     expect(
@@ -1121,7 +1121,7 @@ describe("MCP admin contracts", () => {
     ).not.toBe(true);
     for (const document of [readme, adr]) {
       expect(document).toMatch(
-        /directly\s+(?:import|imports|consume|consumes)(?:\s+the)?(?:\s+published)?\s+`@plasius\/schema \^1\.5\.7`/i,
+        /directly\s+(?:import|imports|consume|consumes)(?:\s+the)?(?:\s+published)?\s+`@plasius\/schema \^1\.5\.8`/i,
       );
       expect(document).not.toMatch(/release (?:remains )?blocked/i);
     }
