@@ -2,6 +2,20 @@
 
 ## Unreleased
 
+- **Added**
+  - (placeholder)
+
+- **Changed**
+  - (placeholder)
+
+- **Fixed**
+  - (placeholder)
+
+- **Security**
+  - (placeholder)
+
+## [0.7.4] - 2026-12-13
+
 - Refresh npm dependencies and qualify the published Schema 1.5.8 contract and registry integrity baseline.
 
 - **Added**
@@ -468,3 +482,4 @@
 [0.7.1]: https://github.com/Plasius-LTD/mcp-admin-contracts/releases/tag/v0.7.1
 [0.7.2]: https://github.com/Plasius-LTD/mcp-admin-contracts/releases/tag/v0.7.2
 [0.7.3]: https://github.com/Plasius-LTD/mcp-admin-contracts/releases/tag/v0.7.3
+[0.7.4]: https://github.com/Plasius-LTD/mcp-admin-contracts/releases/tag/v0.7.4
